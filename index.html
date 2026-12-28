@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#234eda"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="每天一小时，盲听、听写、核对、跟读背诵，再用瑞典语表达自己的生活。">
+<title>Svenska Studio · 瑞典语练习室</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar"><a href="#home" class="brand"><span class="brand-icon">S<span>•</span></span><span>Svenska<small>STUDIO</small></span></a><p class="sidebar-tag">每天一小时，向前一点。</p><nav class="desktop-nav" aria-label="主导航"></nav><div class="sidebar-foot"><span class="flag" aria-hidden="true"></span><p>从 SFI C，走向更自如的表达。<small>2027 · 30 天练习计划</small></p></div></aside>
+<div class="workspace"><header class="topbar"><a href="#home" class="mobile-brand"><span class="brand-icon">S<span>•</span></span><b>Svenska Studio</b></a><span class="desktop-top-label">DIN SVENSKA, VARJE DAG</span><div class="header-actions"><span id="online-status" class="connection-label">本机记录</span><button class="avatar" data-action="route" data-route="settings" aria-label="打开个人设置">J</button></div></header>
+<main id="view" tabindex="-1"><div class="loading">正在准备你的瑞典语练习室…</div></main></div>
+<nav class="bottom-nav" aria-label="手机导航"></nav>
+</div>
+<audio id="main-audio" preload="metadata"></audio>
+<input type="file" id="audio-import" accept="audio/*,.mp3,.m4a,.wav" hidden>
+<input type="file" id="backup-import" accept="application/json,.json" hidden>
+<dialog id="modal"><div class="modal-head"><h2 id="modal-title"></h2><button class="icon-button" data-action="close-modal" aria-label="关闭">×</button></div><div id="modal-body"></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script><script src="model.js"></script><script src="app.js"></script>
+</body></html>
